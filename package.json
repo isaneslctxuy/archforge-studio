@@ -1,0 +1,9 @@
+{
+  "name": "archforge-studio",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Local-first codebase, Docker Compose, SQL DDL, and Cloudflare Wrangler to precision architecture diagram engine (Sugiyama layering + orthogonal bus routing).",
+  "scripts": {
+    "test": "node --test tests/archforge.test.js"
+  }
+}
